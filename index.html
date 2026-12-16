@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#087f83">
+  <title>Abdul Jalil Farooqi | Digital Business Card</title>
+  <style>
+    :root {
+      --teal: #087f83;
+      --deep: #07565f;
+      --cyan: #22c7c9;
+      --ink: #18343b;
+      --muted: #647b80;
+      --paper: #ffffff;
+      --pale: #eaf8f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 16px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #e8f7f6, #f5fbfb 55%, #e4f2f4);
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+    }
+    .card {
+      width: min(100%, 440px);
+      overflow: hidden;
+      background: var(--paper);
+      border-radius: 22px;
+      box-shadow: 0 18px 55px rgba(5, 74, 82, .16);
+    }
+    .hero {
+      position: relative;
+      padding: 34px 28px 30px;
+      color: white;
+      text-align: center;
+      background: linear-gradient(135deg, var(--deep), var(--teal) 65%, var(--cyan));
+    }
+    .monogram {
+      width: 78px; height: 78px;
+      margin: 0 auto 15px;
+      display: grid; place-items: center;
+      border: 2px solid rgba(255,255,255,.8);
+      border-radius: 50%;
+      background: rgba(255,255,255,.13);
+      font-size: 25px; font-weight: 700; letter-spacing: 1px;
+    }
+    h1 { margin: 0; font-size: 25px; line-height: 1.2; }
+    .role { margin: 9px 0 0; color: #d8ffff; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; }
+    .company { margin: 13px 0 0; font-size: 15px; font-weight: 700; }
+    .content { padding: 24px 25px 26px; }
+    .section-title {
+      margin: 0 0 14px;
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .detail {
+      display: flex; gap: 13px; align-items: flex-start;
+      padding: 12px 0;
+      border-bottom: 1px solid #edf2f2;
+    }
+    .detail:last-of-type { border-bottom: 0; }
+    .ico {
+      flex: 0 0 34px; height: 34px;
+      display: grid; place-items: center;
+      border-radius: 10px;
+      color: var(--teal);
+      background: var(--pale);
+      font-size: 16px; font-weight: 700;
+    }
+    .detail-label { display: block; margin: 1px 0 4px; color: var(--muted); font-size: 11px; }
+    .detail-value { color: var(--ink); font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; text-decoration: none; }
+    .detail-value:hover { color: var(--teal); }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 22px; }
+    .btn {
+      min-height: 46px; display: flex; align-items: center; justify-content: center;
+      padding: 10px 12px; border-radius: 11px; text-decoration: none;
+      font-size: 13px; font-weight: 700; transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: .92; }
+    .primary { color: white; background: var(--teal); }
+    .secondary { color: var(--deep); background: #e8f7f6; border: 1px solid #ccebea; }
+    .footer { padding: 15px 20px; text-align: center; color: #789096; background: #f8fbfb; font-size: 11px; }
+    @media (max-width: 360px) {
+      .content { padding: 20px 18px; }
+      .hero { padding-left: 18px; padding-right: 18px; }
+      h1 { font-size: 22px; }
+      .actions { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="hero">
+      <div class="monogram" aria-hidden="true">AJF</div>
+      <h1>Abdul Jalil Farooqi</h1>
+      <p class="role">Regional Sales Manager (RSM)</p>
+      <p class="company">Bharat Parenterals Limited</p>
+    </header>
+
+    <section class="content" aria-label="Contact details">
+      <h2 class="section-title">Contact Information</h2>
+
+      <div class="detail">
+        <span class="ico" aria-hidden="true">☎</span>
+        <div><span class="detail-label">Office Mobile</span>
+          <a class="detail-value" href="tel:+93700003612">+93 700 003 612</a>
+        </div>
+      </div>
+
+      <div class="detail">
+        <span class="ico" aria-hidden="true">◉</span>
+        <div><span class="detail-label">WhatsApp</span>
+          <a class="detail-value" href="https://wa.me/93703020600" target="_blank" rel="noopener">+93 703 020 600</a>
+        </div>
+      </div>
+
+      <div class="detail">
+        <span class="ico" aria-hidden="true">✉</span>
+        <div><span class="detail-label">Email Address</span>
+          <a class="detail-value" href="mailto:abduljalil.farooqi60@gmial.com">abduljalil.farooqi60@gmial.com</a>
+        </div>
+      </div>
+
+      <div class="detail">
+        <span class="ico" aria-hidden="true">⌖</span>
+        <div><span class="detail-label">Office Address</span>
+          <span class="detail-value">New Shahid Ltd, Ayoubi Darmal Market, 3rd Floor, Shah Zaman Watt, Kandahar, Afghanistan</span>
+        </div>
+      </div>
+
+      <div class="detail">
+        <span class="ico" aria-hidden="true">◎</span>
+        <div><span class="detail-label">Company Website</span>
+          <a class="detail-value" href="https://www.bplindia.in" target="_blank" rel="noopener">www.bplindia.in</a>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn primary" href="contact.vcf" download>＋ Save Contact</a>
+        <a class="btn secondary" href="https://wa.me/93703020600" target="_blank" rel="noopener">Message on WhatsApp</a>
+      </div>
+    </section>
+    <footer class="footer">Bharat Parenterals Limited · Digital Business Card</footer>
+  </main>
+</body>
+</html>
